@@ -1,0 +1,10 @@
+# Netlify cache rules: let browsers reuse static files instead of
+# re-checking all of them on every refresh. HTML stays fresh.
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/wp-content/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/wp-includes/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

@@ -213,19 +213,30 @@
     // /Animate layout
 
     //On Window load & Resize
+    // Start the site as soon as the HTML is ready instead of waiting for every
+    // image, font and iframe to finish downloading (window 'load').
+    var pageStarted = false;
+    function startPage() {
+        if (pageStarted) { return; }
+        pageStarted = true;
+        // Animation on Page Loading
+        $(".preloader").fadeOut( 400, "linear" );
+        animateLayout();
+
+         // initializing page transition.
+        var ptPage = $('.animated-sections');
+            if (ptPage[0]) {
+                PageTransitions.init({
+                    menu: 'ul.main-menu',
+                });
+            }
+    }
+    $(startPage);
+
     $(window)
         .on('load', function() { //Load
-            // Animation on Page Loading
-            $(".preloader").fadeOut( 800, "linear" );
-            animateLayout();
-
-             // initializing page transition.
-            var ptPage = $('.animated-sections');
-                if (ptPage[0]) {
-                    PageTransitions.init({
-                        menu: 'ul.main-menu',
-                    });
-                }
+            startPage();
+            updateScroll();
             })
         .on('resize', function() { //Resize
             updateScroll();
