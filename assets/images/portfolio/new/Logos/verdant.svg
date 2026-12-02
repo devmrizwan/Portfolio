@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <title>Verdant organic skincare logo presentation</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEF2E6"/><stop offset="1" stop-color="#D5E0CB"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".38" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2F4A38" flood-opacity=".22"/></filter>
+    <filter id="shm" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#2F4A38" flood-opacity=".35"/></filter>
+    
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <rect x="50" y="50" width="1100" height="1100" rx="36" fill="none" stroke="#2F4A38" stroke-opacity=".14" stroke-width="2"/>
+  <text x="100" y="116" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="5" fill="#2F4A38" fill-opacity=".55">BRAND IDENTITY</text>
+  <text x="1100" y="116" text-anchor="end" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="5" fill="#2F4A38" fill-opacity=".55">ORGANIC SKINCARE</text>
+  <g transform="translate(600,420) scale(1.65)" filter="url(#shm)">
+  <circle r="124" fill="none" stroke="#3F6B4B" stroke-width="5" stroke-opacity=".55"/>
+  <path d="M0,88 C-66,66 -96,-8 -70,-80 C-18,-56 22,12 0,88 Z" fill="#3F6B4B"/>
+  <path d="M0,88 C66,66 96,-8 70,-80 C18,-56 -22,12 0,88 Z" fill="#8FB08A" fill-opacity=".92"/>
+  <path d="M-6,70 C-34,24 -52,-20 -62,-62" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+  <path d="M6,70 C34,24 52,-20 62,-62" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="0" cy="-96" r="9" fill="#3F6B4B"/></g>
+  <text x="600" y="725" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="120" font-weight="400" letter-spacing="6" fill="#2F4A38">Verdant</text>
+  <text x="600" y="790" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="14" fill="#5E8567">PURE · ORGANIC · SKINCARE</text>
+  <text x="600" y="842" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#2F4A38" fill-opacity=".65">Grown gently. Made to glow.</text>
+  <line x1="100" y1="880" x2="1100" y2="880" stroke="#2F4A38" stroke-opacity=".14" stroke-width="2"/>
+  <text x="100" y="925" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#2F4A38" fill-opacity=".5">PALETTE</text>
+  <circle cx="190" cy="990" r="36" fill="#2F4A38"  filter="url(#sh)"/>
+    <text x="190" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#2F4A38" fill-opacity=".6">#2F4A38</text>
+<circle cx="290" cy="990" r="36" fill="#6F9A76"  filter="url(#sh)"/>
+    <text x="290" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#2F4A38" fill-opacity=".6">#6F9A76</text>
+<circle cx="390" cy="990" r="36" fill="#B7CDB0"  filter="url(#sh)"/>
+    <text x="390" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#2F4A38" fill-opacity=".6">#B7CDB0</text>
+<circle cx="490" cy="990" r="36" fill="#C9A98B"  filter="url(#sh)"/>
+    <text x="490" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#2F4A38" fill-opacity=".6">#C9A98B</text>
+  <g transform="translate(690,925)">
+    <rect width="170" height="130" rx="18" fill="#2F4A38"  filter="url(#sh)"/>
+    <g transform="translate(85,50) scale(.3)">
+  <circle r="124" fill="none" stroke="#E3EEDC" stroke-width="5" stroke-opacity=".55"/>
+  <path d="M0,88 C-66,66 -96,-8 -70,-80 C-18,-56 22,12 0,88 Z" fill="#E3EEDC"/>
+  <path d="M0,88 C66,66 96,-8 70,-80 C18,-56 -22,12 0,88 Z" fill="#A7C7A0" fill-opacity=".92"/>
+  <path d="M-6,70 C-34,24 -52,-20 -62,-62" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+  <path d="M6,70 C34,24 52,-20 62,-62" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="0" cy="-96" r="9" fill="#E3EEDC"/></g>
+    <text x="85" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" letter-spacing="1" fill="#E3EEDC">Verdant</text>
+  </g>
+  <g transform="translate(890,925)">
+    <rect width="170" height="130" rx="18" fill="#FBF9F2" stroke="#2F4A38" stroke-opacity=".15" stroke-width="2" filter="url(#sh)"/>
+    <g transform="translate(85,50) scale(.3)">
+  <circle r="124" fill="none" stroke="#3F6B4B" stroke-width="5" stroke-opacity=".55"/>
+  <path d="M0,88 C-66,66 -96,-8 -70,-80 C-18,-56 22,12 0,88 Z" fill="#3F6B4B"/>
+  <path d="M0,88 C66,66 96,-8 70,-80 C18,-56 -22,12 0,88 Z" fill="#8FB08A" fill-opacity=".92"/>
+  <path d="M-6,70 C-34,24 -52,-20 -62,-62" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+  <path d="M6,70 C34,24 52,-20 62,-62" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="0" cy="-96" r="9" fill="#3F6B4B"/></g>
+    <text x="85" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" letter-spacing="1" fill="#3F6B4B">Verdant</text>
+  </g>
+</svg>

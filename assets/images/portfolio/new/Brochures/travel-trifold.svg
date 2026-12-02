@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe9ee"/><stop offset="1" stop-color="#b9cbd6"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb26b"/><stop offset="0.5" stop-color="#ff7a59"/><stop offset="1" stop-color="#1b6f8f"/></linearGradient>
+<linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c7fa8"/><stop offset="1" stop-color="#f6d58e"/></linearGradient>
+<linearGradient id="alp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a7fb5"/><stop offset="1" stop-color="#cfe0f2"/></linearGradient>
+<linearGradient id="des" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#d9772b"/></linearGradient>
+<linearGradient id="cov" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e4d6b"/><stop offset="0.6" stop-color="#1b8aa8"/><stop offset="1" stop-color="#f7c873"/></linearGradient>
+<linearGradient id="foldL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.12"/><stop offset="0.12" stop-color="#000" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="16"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope="0.3"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c1"><rect width="330" height="520"/></clipPath>
+<clipPath id="c2"><rect width="300" height="420"/></clipPath>
+<symbol id="plane" viewBox="0 0 100 100"><path d="M50 4 C54 4 56 10 56 18 L56 38 L96 60 L96 68 L56 56 L56 78 L68 88 L68 94 L50 90 L32 94 L32 88 L44 78 L44 56 L4 68 L4 60 L44 38 L44 18 C44 10 46 4 50 4Z" fill="#fff"/></symbol>
+</defs>
+<rect width="1200" height="1200" fill="url(#bg)"/>
+<circle cx="1050" cy="150" r="260" fill="#fff" opacity="0.25"/>
+<text x="105" y="62" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="5" fill="#2d5568" opacity="0.7">HORIZON TRAVELS  /  TRI-FOLD BROCHURE  /  INSIDE SPREAD</text>
+
+<!-- OPEN SPREAD -->
+<g transform="translate(105 90)" filter="url(#sh)">
+<!-- panel 1 destinations -->
+<g>
+<rect width="330" height="520" fill="#fffaf2"/>
+<g clip-path="url(#c1)" font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<rect width="330" height="14" fill="#ff7a59"/>
+<text x="26" y="52" font-size="11" font-weight="700" letter-spacing="4" fill="#ff7a59">01 · DESTINATIONS</text>
+<text x="26" y="88" font-size="27" font-weight="800" fill="#0e4d6b">Where to next?</text>
+<!-- card 1 -->
+<g transform="translate(26 108)"><rect width="278" height="108" rx="10" fill="url(#sea)"/><circle cx="210" cy="40" r="22" fill="#ffe9a8"/><path d="M0 74 Q40 62 80 74 T160 74 T240 74 T278 70 V108 H0Z" fill="#0e4d6b" opacity="0.8"/><path d="M0 90 Q40 80 80 90 T160 90 T240 90 T278 88 V108 H0Z" fill="#0b3a52"/><path d="M60 74 l14 -26 l14 26z" fill="#fff"/><rect x="73" y="74" width="2" height="6" fill="#fff"/>
+<text x="14" y="26" font-size="16" font-weight="700" fill="#fff">Santorini, Greece</text><text x="14" y="44" font-size="11" fill="#fff" opacity="0.9">Sunsets &amp; white-washed villages</text></g>
+<!-- card 2 -->
+<g transform="translate(26 228)"><rect width="278" height="108" rx="10" fill="url(#alp)"/><path d="M0 108 L60 40 L100 80 L150 20 L215 90 L250 56 L278 84 V108Z" fill="#3f5f8f"/><path d="M150 20 L135 42 L150 38 L162 46Z" fill="#fff"/><path d="M60 40 L48 56 L62 52 L70 58Z" fill="#fff"/><rect y="92" width="278" height="16" fill="#2f6f4a"/>
+<text x="14" y="26" font-size="16" font-weight="700" fill="#0e2a4a">Swiss Alps</text><text x="14" y="44" font-size="11" fill="#0e2a4a">Scenic rail &amp; mountain lodges</text></g>
+<!-- card 3 -->
+<g transform="translate(26 348)"><rect width="278" height="108" rx="10" fill="url(#des)"/><circle cx="70" cy="40" r="20" fill="#fff6d2"/><path d="M0 108 Q70 54 140 86 T278 70 V108Z" fill="#c4661f"/><path d="M0 108 Q90 84 170 98 T278 90 V108Z" fill="#9e4a12"/>
+<text x="14" y="26" font-size="16" font-weight="700" fill="#fff" >Dubai &amp; Wadi Rum</text><text x="14" y="44" font-size="11" fill="#fff">Desert camps &amp; skyline nights</text><text x="14" y="26" font-size="0"> </text></g>
+<text x="26" y="486" font-size="11" fill="#5b6f7a">+ 40 more destinations at www.horizontravels.example</text>
+</g>
+</g>
+<!-- panel 2 packages -->
+<g transform="translate(330 0)">
+<rect width="330" height="520" fill="#ffffff"/>
+<rect width="330" height="520" fill="url(#foldL)"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<rect width="330" height="14" fill="#1b8aa8"/>
+<text x="26" y="52" font-size="11" font-weight="700" letter-spacing="4" fill="#1b8aa8">02 · HOLIDAY PACKAGES</text>
+<text x="26" y="88" font-size="27" font-weight="800" fill="#0e4d6b">Pick your escape</text>
+<g transform="translate(26 112)">
+<rect width="278" height="104" rx="10" fill="#eaf6fa"/><rect width="6" height="104" rx="3" fill="#1b8aa8"/>
+<text x="20" y="28" font-size="15" font-weight="700" fill="#0e4d6b">Aegean Escape</text><text x="20" y="46" font-size="11" fill="#5b6f7a">7 nights · flights · 4★ hotel · breakfast</text>
+<text x="20" y="84" font-size="12" fill="#5b6f7a">from</text><text x="52" y="86" font-size="26" font-weight="800" fill="#ff7a59">£899</text><text x="128" y="84" font-size="11" fill="#5b6f7a">per person</text>
+<rect x="206" y="70" width="58" height="22" rx="11" fill="#1b8aa8"/><text x="235" y="85" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">BOOK</text></g>
+<g transform="translate(26 228)">
+<rect width="278" height="104" rx="10" fill="#fff3ec"/><rect width="6" height="104" rx="3" fill="#ff7a59"/>
+<text x="20" y="28" font-size="15" font-weight="700" fill="#0e4d6b">Alpine Rail Journey</text><text x="20" y="46" font-size="11" fill="#5b6f7a">5 nights · rail pass · chalet stay</text>
+<text x="20" y="84" font-size="12" fill="#5b6f7a">from</text><text x="52" y="86" font-size="26" font-weight="800" fill="#ff7a59">£1,149</text><text x="140" y="84" font-size="11" fill="#5b6f7a">per person</text>
+<rect x="206" y="70" width="58" height="22" rx="11" fill="#ff7a59"/><text x="235" y="85" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">BOOK</text></g>
+<g transform="translate(26 344)">
+<rect width="278" height="104" rx="10" fill="#fdf6e3"/><rect width="6" height="104" rx="3" fill="#e0a526"/>
+<text x="20" y="28" font-size="15" font-weight="700" fill="#0e4d6b">Desert &amp; Skyline</text><text x="20" y="46" font-size="11" fill="#5b6f7a">6 nights · safari · luxury camp</text>
+<text x="20" y="84" font-size="12" fill="#5b6f7a">from</text><text x="52" y="86" font-size="26" font-weight="800" fill="#ff7a59">£1,399</text><text x="140" y="84" font-size="11" fill="#5b6f7a">per person</text>
+<rect x="206" y="70" width="58" height="22" rx="11" fill="#e0a526"/><text x="235" y="85" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">BOOK</text></g>
+<text x="26" y="486" font-size="11" fill="#5b6f7a">Prices valid for 2027 departures. Free cancellation 30 days.</text>
+</g>
+</g>
+<!-- panel 3 contact -->
+<g transform="translate(660 0)">
+<rect width="330" height="520" fill="#0e4d6b"/>
+<rect width="330" height="520" fill="url(#foldL)"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<rect width="330" height="14" fill="#f7c873"/>
+<text x="26" y="52" font-size="11" font-weight="700" letter-spacing="4" fill="#f7c873">03 · GET IN TOUCH</text>
+<text x="26" y="88" font-size="27" font-weight="800" fill="#fff">Plan it with us</text>
+<!-- map -->
+<g transform="translate(26 108)"><rect width="278" height="130" rx="10" fill="#14607f"/>
+<g stroke="#2a7ea0" stroke-width="1"><path d="M0 40H278M0 80H278M0 120H278M50 0V130M110 0V130M170 0V130M230 0V130"/></g>
+<path d="M30 100 Q90 20 150 70 T250 30" stroke="#f7c873" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+<circle cx="30" cy="100" r="6" fill="#f7c873"/><g transform="translate(250 30)"><circle r="12" fill="#ff7a59"/><circle r="4" fill="#fff"/></g></g>
+<g fill="#fff" font-size="14">
+<text x="26" y="282" font-size="11" font-weight="700" letter-spacing="3" fill="#f7c873">CALL</text><text x="26" y="304" font-weight="600">+44 20 0000 0318</text>
+<text x="26" y="338" font-size="11" font-weight="700" letter-spacing="3" fill="#f7c873">EMAIL</text><text x="26" y="360" font-weight="600">hello@horizontravels.example</text>
+<text x="26" y="394" font-size="11" font-weight="700" letter-spacing="3" fill="#f7c873">VISIT</text><text x="26" y="416" font-weight="600">12 Harbour Walk, London E14</text>
+</g>
+<rect x="26" y="440" width="170" height="40" rx="20" fill="#ff7a59"/><text x="111" y="465" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Book a free call</text>
+<text x="212" y="465" font-size="11" fill="#cfe6ee">www.horizontravels.example</text>
+</g>
+</g>
+</g>
+
+<!-- FOLDED COVER -->
+<g transform="translate(205 668) rotate(-3 150 210)">
+<g filter="url(#sh)"><rect x="34" y="-14" width="300" height="420" fill="#e9eef1"/></g>
+<g filter="url(#sh)">
+<rect width="300" height="420" fill="url(#cov)"/>
+<g clip-path="url(#c2)">
+<circle cx="150" cy="250" r="64" fill="#ffe3a0"/>
+<path d="M0 290 Q40 276 80 290 T160 290 T240 290 T300 286 V420 H0Z" fill="#0b4663"/>
+<path d="M0 326 Q40 312 80 326 T160 326 T240 326 T300 322 V420 H0Z" fill="#093a52"/>
+<path d="M0 364 Q40 350 80 364 T160 364 T240 364 T300 360 V420 H0Z" fill="#072f43"/>
+<use href="#plane" x="170" y="60" width="64" height="64" transform="rotate(40 202 92)"/>
+<path d="M60 150 C100 130 140 120 190 100" stroke="#fff" stroke-width="2" fill="none" stroke-dasharray="3 7" opacity="0.7"/>
+</g>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif" fill="#fff">
+<circle cx="40" cy="44" r="12" fill="#f7c873"/><path d="M28 50 Q40 34 52 50" fill="none" stroke="#0e4d6b" stroke-width="3"/>
+<text x="62" y="49" font-size="17" font-weight="800" letter-spacing="3">HORIZON</text>
+<text x="62" y="62" font-size="8" font-weight="600" letter-spacing="6" fill="#f7c873">TRAVELS</text>
+<text x="26" y="180" font-size="12" font-weight="600" letter-spacing="4" fill="#f7c873" opacity="0">.</text>
+<text x="26" y="396" font-size="10" fill="#fff" opacity="0.85">www.horizontravels.example</text>
+</g>
+</g>
+<g font-family="Georgia, serif" fill="#fff"><text x="26" y="204" font-size="34" font-weight="700">Discover</text><text x="26" y="242" font-size="34" font-style="italic" fill="#f7c873">the world's</text></g>
+<g font-family="Georgia, serif" fill="#fff"><text x="26" y="280" font-size="34" font-weight="700">horizons</text></g>
+<text x="26" y="312" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" fill="#fff" opacity="0.9">Holiday guide 2027</text>
+</g>
+
+<!-- design notes -->
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<text x="620" y="760" font-size="12" font-weight="700" letter-spacing="5" fill="#2d5568">FOLDED COVER</text>
+<text x="620" y="812" font-size="38" font-weight="800" fill="#0e4d6b">Horizon Travels</text>
+<text x="620" y="846" font-size="38" font-weight="300" fill="#0e4d6b">Holiday Guide 2027</text>
+<text x="620" y="888" font-size="15" fill="#3d5b6b">DL tri-fold · 6 panels · gloss silk 170gsm</text>
+<g transform="translate(620 930)"><rect width="64" height="64" rx="10" fill="#0e4d6b"/><rect x="76" width="64" height="64" rx="10" fill="#1b8aa8"/><rect x="152" width="64" height="64" rx="10" fill="#f7c873"/><rect x="228" width="64" height="64" rx="10" fill="#ff7a59"/><rect x="304" width="64" height="64" rx="10" fill="#fffaf2"/></g>
+<g font-size="11" fill="#3d5b6b"><text x="620" y="1030">#0E4D6B</text><text x="696" y="1030">#1B8AA8</text><text x="772" y="1030">#F7C873</text><text x="848" y="1030">#FF7A59</text><text x="924" y="1030">#FFFAF2</text></g>
+<text x="620" y="1074" font-size="14" fill="#3d5b6b">Typeface: Georgia headlines · Poppins body</text>
+</g>
+</svg>

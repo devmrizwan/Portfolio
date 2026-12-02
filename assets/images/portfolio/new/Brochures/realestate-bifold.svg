@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceff3"/><stop offset="1" stop-color="#c9d1db"/></linearGradient>
+<linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14264a"/><stop offset="1" stop-color="#091328"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c776"/><stop offset="0.5" stop-color="#c9a24a"/><stop offset="1" stop-color="#9b7628"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d4a7c"/><stop offset="1" stop-color="#16294f"/></linearGradient>
+<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a3a"/><stop offset="0.7" stop-color="#3b3f73"/><stop offset="1" stop-color="#d9a35e"/></linearGradient>
+<linearGradient id="spine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="0.5" stop-color="#000" stop-opacity="0.18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="16"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope="0.32"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="cv"><rect width="330" height="440"/></clipPath>
+<g id="tower"><rect width="60" height="250" fill="url(#glass)"/><g fill="#e9c776" opacity="0.85"><rect x="6" y="10" width="10" height="8"/><rect x="25" y="10" width="10" height="8"/><rect x="44" y="10" width="10" height="8"/><rect x="6" y="30" width="10" height="8"/><rect x="25" y="30" width="10" height="8"/><rect x="44" y="30" width="10" height="8"/><rect x="6" y="50" width="10" height="8"/><rect x="44" y="50" width="10" height="8"/><rect x="25" y="70" width="10" height="8"/><rect x="6" y="90" width="10" height="8"/><rect x="25" y="90" width="10" height="8"/><rect x="44" y="110" width="10" height="8"/><rect x="6" y="130" width="10" height="8"/><rect x="25" y="150" width="10" height="8"/><rect x="44" y="170" width="10" height="8"/><rect x="6" y="190" width="10" height="8"/></g></g>
+</defs>
+<rect width="1200" height="1200" fill="url(#bg)"/>
+<circle cx="1080" cy="120" r="280" fill="#fff" opacity="0.35"/>
+<text x="100" y="52" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="5" fill="#3a465c" opacity="0.75">SKYLINE RESIDENCES  /  BI-FOLD BROCHURE  /  INSIDE SPREAD</text>
+
+<!-- INSIDE SPREAD -->
+<g transform="translate(100 72)" filter="url(#sh)">
+<!-- left page: floor plan -->
+<rect width="500" height="560" fill="#fbf9f4"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<rect width="500" height="10" fill="url(#gold)"/>
+<text x="36" y="52" font-size="11" font-weight="700" letter-spacing="4" fill="#b08a35">THE RESIDENCE</text>
+<text x="36" y="90" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#0f1f3f">Two-bedroom Sky Suite</text>
+<text x="36" y="112" font-size="12" fill="#5a6475">112 m² interior · 18 m² terrace · floors 12–38</text>
+<g transform="translate(66 150)">
+<rect x="-8" y="-8" width="376" height="326" fill="#f1ece0"/>
+<g fill="#fff"><rect width="360" height="310"/></g>
+<g fill="#f6efe0"><rect x="0" y="0" width="210" height="180"/></g>
+<g fill="#eaf0f7"><rect x="210" y="118" width="150" height="62"/><rect x="180" y="180" width="80" height="130"/></g>
+<g fill="#f3ecdc"><rect x="0" y="180" width="180" height="130"/><rect x="260" y="180" width="100" height="130"/></g>
+<rect x="210" y="0" width="150" height="118" fill="#fbf6ea"/>
+<!-- terrace -->
+<rect x="0" y="-8" width="210" height="0" fill="none"/>
+<g stroke="#0f1f3f" stroke-width="7" fill="none" stroke-linejoin="miter"><rect width="360" height="310"/></g>
+<g stroke="#0f1f3f" stroke-width="4" fill="none"><path d="M210 0V180"/><path d="M210 118H360"/><path d="M0 180H80M110 180H180M180 180V310M180 180H210"/><path d="M210 180H360"/><path d="M260 180V310"/></g>
+<!-- doors -->
+<g stroke="#b08a35" stroke-width="2" fill="none"><path d="M80 180 A30 30 0 0 1 110 210"/><path d="M180 232 A28 28 0 0 0 208 260" stroke-width="0"/><path d="M260 240 A26 26 0 0 0 234 266"/><path d="M210 140 A24 24 0 0 0 234 118"/></g>
+<g stroke="#b08a35" stroke-width="2"><path d="M80 180L110 180" stroke="#fff" stroke-width="5"/></g>
+<!-- furniture -->
+<g fill="none" stroke="#7f8aa0" stroke-width="2">
+<rect x="26" y="30" width="86" height="34" rx="8"/><rect x="26" y="70" width="34" height="62" rx="8"/><rect x="128" y="100" width="62" height="42" rx="4"/><circle cx="144" cy="121" r="7"/><circle cx="174" cy="121" r="7"/>
+<rect x="228" y="20" width="118" height="22"/><circle cx="244" cy="30" r="5"/><circle cx="268" cy="30" r="5"/>
+<rect x="24" y="214" width="96" height="76" rx="6"/><rect x="30" y="220" width="38" height="20" rx="4"/><rect x="74" y="220" width="38" height="20" rx="4"/>
+<rect x="274" y="214" width="72" height="76" rx="6"/><rect x="280" y="220" width="60" height="20" rx="4"/>
+<rect x="224" y="130" width="40" height="30" rx="6"/><circle cx="330" cy="150" r="14"/>
+</g>
+<g font-size="10" font-weight="700" letter-spacing="1" fill="#0f1f3f" text-anchor="middle">
+<text x="105" y="162">LIVING / DINING</text><text x="285" y="76">KITCHEN</text><text x="90" y="268" dy="0">MASTER</text><text x="305" y="270" dy="0">BEDROOM 2</text><text x="220" y="250">BATH</text><text x="285" y="104" font-size="0">.</text>
+</g>
+<text x="285" y="170" font-size="9" text-anchor="middle" fill="#5a6475" font-family="Poppins, 'Segoe UI', Arial, sans-serif">BATH</text>
+<!-- dimensions -->
+<g stroke="#b08a35" stroke-width="1.5" fill="none"><path d="M0 336H360M0 330V342M360 330V342"/></g>
+<text x="180" y="354" text-anchor="middle" font-size="10" font-weight="600" fill="#b08a35">11.2 m</text>
+<!-- terrace dashed -->
+<g stroke="#b08a35" stroke-width="2" fill="none" stroke-dasharray="6 5"><rect x="0" y="-30" width="210" height="22"/></g>
+<text x="105" y="-14" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="2" fill="#b08a35">TERRACE</text>
+<!-- north -->
+<g transform="translate(398 20)"><circle r="16" fill="none" stroke="#0f1f3f" stroke-width="1.5"/><path d="M0 -12 L5 6 L0 2 L-5 6Z" fill="#0f1f3f"/><text y="30" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1f3f">N</text></g>
+</g>
+<text x="36" y="540" font-size="10" fill="#7a8394">Plan not to scale. Furniture indicative only.</text>
+</g>
+<!-- right page -->
+<g transform="translate(500 0)">
+<rect width="500" height="560" fill="#0f1f3f"/>
+<rect width="500" height="10" fill="url(#gold)"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<text x="40" y="52" font-size="11" font-weight="700" letter-spacing="4" fill="#e0b85a">LIFE AT SKYLINE</text>
+<text x="40" y="90" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#fff">Amenities</text>
+<!-- icons -->
+<g transform="translate(40 120)" stroke="#e0b85a" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g><circle cx="26" cy="26" r="26"/><path d="M12 30q5-6 10 0t10 0t10 0M12 38q5-6 10 0t10 0t10 0"/><path d="M20 20V14a5 5 0 0 1 10 0"/></g>
+<g transform="translate(130 0)"><circle cx="26" cy="26" r="26"/><path d="M12 26h28M15 18v16M10 22v8M37 18v16M42 22v8"/></g>
+<g transform="translate(260 0)"><circle cx="26" cy="26" r="26"/><path d="M19 38V15h10a7 7 0 0 1 0 14H19"/></g>
+<g transform="translate(390 0)" ><circle cx="26" cy="26" r="26" transform="translate(0 0) scale(0.0001)"/></g>
+<g transform="translate(0 100)"><circle cx="26" cy="26" r="26"/><path d="M26 12v24M26 20q-10-2-12-10M26 26q10-2 12-10M20 40h12"/></g>
+<g transform="translate(130 100)"><circle cx="26" cy="26" r="26"/><path d="M26 11l12 5v10c0 8-6 13-12 15c-6-2-12-7-12-15V16z"/><path d="M21 26l4 4l7-8"/></g>
+<g transform="translate(260 100)"><circle cx="26" cy="26" r="26"/><rect x="15" y="14" width="22" height="24" rx="2"/><path d="M26 14v24M21 22l-3-3M31 22l3-3M21 30l-3 3M31 30l3 3" /></g>
+</g>
+<g font-size="12" fill="#d7deea" text-anchor="middle">
+<text x="66" y="198">Infinity Pool</text><text x="196" y="198">Fitness Studio</text><text x="326" y="198">Covered Parking</text>
+<text x="66" y="298">Sky Garden</text><text x="196" y="298">24/7 Security</text><text x="326" y="298">High-speed Lifts</text>
+</g>
+<!-- pricing -->
+<line x1="40" y1="330" x2="460" y2="330" stroke="#e0b85a" stroke-opacity="0.5"/>
+<text x="40" y="360" font-size="11" font-weight="700" letter-spacing="4" fill="#e0b85a">PRICING</text>
+<g font-size="14" fill="#fff">
+<text x="40" y="392" font-weight="600">1 Bedroom · 68 m²</text><text x="460" y="392" text-anchor="end" font-weight="700" fill="#e9c776">from £485,000</text>
+<line x1="40" y1="404" x2="460" y2="404" stroke="#fff" stroke-opacity="0.12"/>
+<text x="40" y="430" font-weight="600">2 Bedroom · 112 m²</text><text x="460" y="430" text-anchor="end" font-weight="700" fill="#e9c776">from £725,000</text>
+<line x1="40" y1="442" x2="460" y2="442" stroke="#fff" stroke-opacity="0.12"/>
+<text x="40" y="468" font-weight="600">Penthouse · 210 m²</text><text x="460" y="468" text-anchor="end" font-weight="700" fill="#e9c776">from £1,890,000</text>
+</g>
+<rect x="40" y="488" width="190" height="42" rx="21" fill="url(#gold)"/>
+<text x="135" y="514" text-anchor="middle" font-size="13" font-weight="800" fill="#0f1f3f">Book a viewing</text>
+<text x="246" y="506" font-size="12" fill="#fff">+44 20 0000 0455</text>
+<text x="246" y="522" font-size="11" fill="#e0b85a">www.skylineresidences.example</text>
+</g>
+</g>
+<rect x="490" y="0" width="20" height="560" fill="url(#spine)"/>
+</g>
+
+<!-- COVER -->
+<g transform="translate(130 722) rotate(-2 165 220)" filter="url(#sh)">
+<rect width="330" height="440" fill="url(#dusk)"/>
+<g clip-path="url(#cv)">
+<circle cx="250" cy="130" r="40" fill="#f7d98c" opacity="0.9"/>
+<g fill="#0b1a3a" opacity="0.6"><rect x="0" y="260" width="50" height="180"/><rect x="60" y="230" width="40" height="210"/><rect x="250" y="250" width="40" height="190"/><rect x="290" y="280" width="50" height="160"/></g>
+<use href="#tower" x="100" y="190" transform="translate(0 0)"/>
+<use href="#tower" x="172" y="238" transform="translate(0 0) scale(1)"/>
+<rect x="0" y="420" width="330" height="20" fill="#091328"/>
+</g>
+<rect width="330" height="130" fill="#0f1f3f" opacity="0.0"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<path d="M30 40 l12 -18 l12 18 l-12 -6z" fill="#e0b85a"/>
+<text x="64" y="42" font-size="12" font-weight="700" letter-spacing="5" fill="#e0b85a">SKYLINE</text>
+<text x="30" y="84" font-family="Georgia, serif" font-size="38" font-weight="700" fill="#fff">Live above</text>
+<text x="30" y="124" font-family="Georgia, serif" font-size="38" font-style="italic" fill="#e9c776">the ordinary</text>
+<text x="30" y="414" font-size="10" font-weight="700" letter-spacing="4" fill="#e0b85a">RESIDENCES · LONDON</text>
+</g>
+<rect x="0" y="0" width="330" height="440" fill="none" stroke="#e0b85a" stroke-opacity="0.5" stroke-width="2" transform="translate(0 0) scale(1)"/>
+</g>
+
+<!-- BACK COVER -->
+<g transform="translate(520 725) rotate(3 165 210)" filter="url(#sh)">
+<rect width="330" height="440" fill="url(#navy)"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
+<path d="M165 90 l16 -24 l16 24 l-16 -8z" fill="#e0b85a" transform="translate(-16 0)"/>
+<text x="165" y="130" font-size="15" font-weight="800" letter-spacing="7" fill="#e0b85a">SKYLINE</text>
+<text x="165" y="150" font-size="9" letter-spacing="6" fill="#fff" opacity="0.8">RESIDENCES</text>
+<line x1="125" y1="178" x2="205" y2="178" stroke="#e0b85a"/>
+<text x="165" y="214" font-size="12" fill="#fff">Show suite open daily 10am – 6pm</text>
+<text x="165" y="240" font-size="12" fill="#fff">21 Meridian Quay, London E14</text>
+<text x="165" y="276" font-size="14" font-weight="700" fill="#e9c776">+44 20 0000 0455</text>
+<text x="165" y="298" font-size="12" fill="#e9c776">www.skylineresidences.example</text>
+<g transform="translate(135 330)"><rect width="60" height="60" fill="#fff"/><g fill="#0f1f3f"><rect x="6" y="6" width="16" height="16"/><rect x="38" y="6" width="16" height="16"/><rect x="6" y="38" width="16" height="16"/><rect x="28" y="28" width="8" height="8"/><rect x="40" y="38" width="14" height="6"/><rect x="28" y="44" width="8" height="10"/></g></g>
+<text x="165" y="418" font-size="8" fill="#fff" opacity="0.6">Images are artist impressions. Prices subject to availability.</text>
+</g>
+</g>
+
+<!-- notes -->
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<text x="900" y="800" font-size="12" font-weight="700" letter-spacing="5" fill="#3a465c">PALETTE</text>
+<g transform="translate(900 820)"><rect width="56" height="56" rx="10" fill="#0f1f3f"/><rect x="68" width="56" height="56" rx="10" fill="#c9a24a"/><rect x="136" width="56" height="56" rx="10" fill="#fbf9f4"/></g>
+<text x="900" y="912" font-size="11" fill="#3a465c">#0F1F3F · #C9A24A · #FBF9F4</text>
+<text x="900" y="970" font-size="12" font-weight="700" letter-spacing="5" fill="#3a465c">FORMAT</text>
+<text x="900" y="996" font-size="14" fill="#3a465c">A4 bi-fold, 4 pages</text>
+<text x="900" y="1018" font-size="14" fill="#3a465c">Matt laminate, gold foil</text>
+<text x="900" y="1062" font-size="12" font-weight="700" letter-spacing="5" fill="#3a465c">TYPE</text>
+<text x="900" y="1088" font-size="14" fill="#3a465c">Georgia · Poppins</text>
+</g>
+</svg>

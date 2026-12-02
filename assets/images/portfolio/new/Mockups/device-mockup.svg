@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <title>Cloudly responsive device mockup</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9ECFF"/><stop offset=".55" stop-color="#E4DDFB"/><stop offset="1" stop-color="#F6DDF0"/></linearGradient>
+    <radialGradient id="blobA" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8B9BFF" stop-opacity=".55"/><stop offset="1" stop-color="#8B9BFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F59BDB" stop-opacity=".5"/><stop offset="1" stop-color="#F59BDB" stop-opacity="0"/></radialGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#312E81"/><stop offset="1" stop-color="#5B3FD0"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6366F1" stop-opacity=".3"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></linearGradient>
+    <linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9DCE6"/><stop offset="1" stop-color="#A9ADBB"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B2D3A"/><stop offset="1" stop-color="#14151D"/></linearGradient>
+    <filter id="ds" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#312E81" flood-opacity=".1"/></filter>
+    <filter id="dev" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#2A2370" flood-opacity=".32"/></filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="220" cy="180" r="380" fill="url(#blobA)"/>
+  <circle cx="1020" cy="1000" r="420" fill="url(#blobB)"/>
+  <text x="600" y="110" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="700" fill="#25206B" text-anchor="middle" letter-spacing="-1">Cloudly</text>
+  <text x="600" y="148" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" fill="#25206B" text-anchor="middle" fill-opacity=".6" letter-spacing="1">One dashboard. Every screen.</text>
+
+  <!-- Laptop -->
+  <g filter="url(#dev)">
+    <rect x="98" y="218" width="704" height="451" rx="22" fill="url(#body)"/>
+    <path d="M40,672 H860 L836,696 Q832,702 824,702 H76 Q68,702 64,696 Z" fill="url(#metal)"/>
+    <rect x="390" y="672" width="120" height="10" rx="5" fill="#8E92A3"/>
+  </g>
+  <circle cx="450" cy="229" r="3" fill="#3C3F52"/>
+  <g transform="translate(110,238)"><clipPath id="lc"><rect width="680" height="425" rx="4"/></clipPath>
+  <g clip-path="url(#lc)">
+    <rect width="680" height="425" fill="#F4F6FF"/>
+    <rect width="140" height="425" fill="url(#side)"/>
+    <g transform="translate(30,30) scale(0.9)" fill="#C7D2FE"><circle cx="-8" cy="0" r="7"/><circle cx="3" cy="-4" r="9"/><circle cx="13" cy="1" r="6.5"/><rect x="-14" y="0" width="34" height="8" rx="4"/></g><text x="52" y="36" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" >Cloudly</text>
+    <rect x="10" y="66" width="120" height="26" rx="8" fill="#FFFFFF" fill-opacity=".14"/><circle cx="26" cy="79" r="5" fill="#A5B4FC" fill-opacity="1"/><text x="40" y="83" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="start" fill-opacity="1">Overview</text><circle cx="26" cy="109" r="5" fill="#FFFFFF" fill-opacity="0.4"/><text x="40" y="113" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="start" fill-opacity="0.65">Analytics</text><circle cx="26" cy="139" r="5" fill="#FFFFFF" fill-opacity="0.4"/><text x="40" y="143" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="start" fill-opacity="0.65">Projects</text><circle cx="26" cy="169" r="5" fill="#FFFFFF" fill-opacity="0.4"/><text x="40" y="173" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="start" fill-opacity="0.65">Customers</text><circle cx="26" cy="199" r="5" fill="#FFFFFF" fill-opacity="0.4"/><text x="40" y="203" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="start" fill-opacity="0.65">Billing</text><circle cx="26" cy="229" r="5" fill="#FFFFFF" fill-opacity="0.4"/><text x="40" y="233" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="start" fill-opacity="0.65">Settings</text>
+    <rect x="12" y="360" width="116" height="48" rx="12" fill="#FFFFFF" fill-opacity=".1"/><text x="24" y="380" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="start" >Pro plan</text><rect x="24" y="390" width="92" height="5" rx="2.5" fill="#FFFFFF" fill-opacity=".2"/><rect x="24" y="390" width="62" height="5" rx="2.5" fill="#A5B4FC"/>
+    <text x="156" y="36" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start" >Overview</text><text x="156" y="52" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start" >Welcome back, Sara</text>
+    <rect x="410" y="20" width="170" height="30" rx="15" fill="#FFFFFF" filter="url(#ds)"/><circle cx="428" cy="35" r="5" fill="none" stroke="#94A3B8" stroke-width="1.5"/><text x="440" y="39" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#94A3B8" text-anchor="start" >Search...</text>
+    <circle cx="604" cy="35" r="15" fill="#FFFFFF" filter="url(#ds)"/><circle cx="604" cy="32" r="3.5" fill="#6366F1"/><circle cx="640" cy="35" r="15" fill="url(#av)"/>
+    <g transform="translate(156,70)"><rect width="160" height="78" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="14" y="24" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start" >Monthly revenue</text><text x="14" y="52" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="start" >$48.2k</text><rect x="14" y="60" width="44" height="12" rx="6" fill="#DCFCE7"/><text x="36" y="69" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#15803D" text-anchor="middle" >+12.4%</text></g><g transform="translate(330,70)"><rect width="160" height="78" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="14" y="24" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start" >Active users</text><text x="14" y="52" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="start" >9,318</text><rect x="14" y="60" width="44" height="12" rx="6" fill="#DCFCE7"/><text x="36" y="69" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#15803D" text-anchor="middle" >+8.1%</text></g><g transform="translate(504,70)"><rect width="160" height="78" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="14" y="24" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start" >Churn rate</text><text x="14" y="52" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="start" >2.4%</text><rect x="14" y="60" width="44" height="12" rx="6" fill="#DCFCE7"/><text x="36" y="69" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#15803D" text-anchor="middle" >-0.6%</text></g>
+    <g transform="translate(156,160)"><rect width="322" height="172" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="16" y="26" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="start" >Revenue growth</text><text x="16" y="41" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start" >Last 12 months</text>
+      <path d="M16,140 C50,120 70,128 100,104 C130,80 150,110 184,84 C216,60 240,76 270,44 L306,34 L306,160 L16,160 Z" fill="url(#area)"/>
+      <path d="M16,140 C50,120 70,128 100,104 C130,80 150,110 184,84 C216,60 240,76 270,44 L306,34" fill="none" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="270" cy="44" r="5" fill="#FFFFFF" stroke="#6366F1" stroke-width="3"/></g>
+    <g transform="translate(492,160)"><rect width="172" height="172" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="16" y="26" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="start" >Traffic sources</text>
+      <circle cx="86" cy="102" r="40" fill="none" stroke="#E0E7FF" stroke-width="16"/>
+      <circle cx="86" cy="102" r="40" fill="none" stroke="#6366F1" stroke-width="16" stroke-dasharray="130 252" transform="rotate(-90 86 102)"/>
+      <circle cx="86" cy="102" r="40" fill="none" stroke="#A78BFA" stroke-width="16" stroke-dasharray="60 252" stroke-dashoffset="-134" transform="rotate(-90 86 102)"/>
+      <text x="86" y="107" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" >68%</text></g>
+    <g transform="translate(156,346)"><rect width="508" height="66" rx="12" fill="#FFFFFF" filter="url(#ds)"/>
+      <text x="16" y="24" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" >Recent invoices</text>
+      <text x="16" y="48" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start" >Northwind Studio</text><text x="190" y="48" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#94A3B8" text-anchor="start" >#INV-2041</text><text x="300" y="48" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#0F172A" text-anchor="start" >$2,400</text><rect x="400" y="37" width="52" height="16" rx="8" fill="#DCFCE7"/><text x="426" y="48.5" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#15803D" text-anchor="middle" >Paid</text></g>
+  </g></g>
+
+  <!-- Tablet -->
+  <g filter="url(#dev)">
+    <rect x="768" y="498" width="300" height="400" rx="30" fill="url(#body)"/>
+  </g>
+  <rect x="768" y="498" width="300" height="400" rx="30" fill="none" stroke="#4A4D63" stroke-width="2"/>
+  <g transform="translate(780,510)"><clipPath id="tc"><rect width="276" height="376" rx="14"/></clipPath>
+  <g clip-path="url(#tc)">
+    <rect width="276" height="376" fill="#F4F6FF"/>
+    <rect width="276" height="52" fill="url(#side)"/>
+    <g transform="translate(26,26) scale(0.8)" fill="#C7D2FE"><circle cx="-8" cy="0" r="7"/><circle cx="3" cy="-4" r="9"/><circle cx="13" cy="1" r="6.5"/><rect x="-14" y="0" width="34" height="8" rx="4"/></g><text x="46" y="31" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" >Cloudly</text>
+    <circle cx="252" cy="26" r="12" fill="url(#av)"/>
+    <text x="16" y="82" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start" >Overview</text><text x="16" y="97" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="start" >Welcome back, Sara</text>
+    <g transform="translate(16,110)"><rect width="118" height="64" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="12" y="20" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="500" fill="#64748B" text-anchor="start" >Revenue</text><text x="12" y="44" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="start" >$48.2k</text><text x="12" y="58" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#15803D" text-anchor="start" >+12.4%</text></g>
+    <g transform="translate(142,110)"><rect width="118" height="64" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="12" y="20" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="500" fill="#64748B" text-anchor="start" >Active users</text><text x="12" y="44" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="start" >9,318</text><text x="12" y="58" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#15803D" text-anchor="start" >+8.1%</text></g>
+    <g transform="translate(16,186)"><rect width="244" height="116" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="14" y="22" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" >Revenue growth</text>
+      <path d="M14,92 C40,80 56,84 82,68 C108,52 124,72 150,56 C178,40 196,50 230,26 L230,104 L14,104 Z" fill="url(#area)"/>
+      <path d="M14,92 C40,80 56,84 82,68 C108,52 124,72 150,56 C178,40 196,50 230,26" fill="none" stroke="#6366F1" stroke-width="2.6" stroke-linecap="round"/></g>
+    <g transform="translate(16,314)"><rect width="244" height="50" rx="12" fill="#FFFFFF" filter="url(#ds)"/><circle cx="24" cy="25" r="11" fill="#E0E7FF"/><text x="44" y="22" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#0F172A" text-anchor="start" >Northwind Studio</text><text x="44" y="36" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="400" fill="#94A3B8" text-anchor="start" >Invoice #INV-2041</text><text x="228" y="30" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end" >$2,400</text></g>
+  </g></g>
+
+  <!-- Phone -->
+  <g filter="url(#dev)">
+    <rect x="160" y="690" width="190" height="380" rx="36" fill="url(#body)"/>
+  </g>
+  <rect x="160" y="690" width="190" height="380" rx="36" fill="none" stroke="#4A4D63" stroke-width="2"/>
+  <g transform="translate(169,699)"><clipPath id="pc"><rect width="172" height="362" rx="26"/></clipPath>
+  <g clip-path="url(#pc)">
+    <rect width="172" height="362" fill="#F4F6FF"/>
+    <rect width="172" height="150" fill="url(#side)"/>
+    <text x="16" y="26" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="600" fill="#FFFFFF" text-anchor="start" >9:41</text><rect x="132" y="18" width="22" height="9" rx="3" fill="#FFFFFF" fill-opacity=".85"/>
+    <g transform="translate(26,54) scale(0.7)" fill="#C7D2FE"><circle cx="-8" cy="0" r="7"/><circle cx="3" cy="-4" r="9"/><circle cx="13" cy="1" r="6.5"/><rect x="-14" y="0" width="34" height="8" rx="4"/></g><text x="42" y="58" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" >Cloudly</text>
+    <circle cx="146" cy="54" r="11" fill="url(#av)"/>
+    <text x="16" y="92" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#FFFFFF" text-anchor="start" fill-opacity=".75">Monthly revenue</text><text x="16" y="118" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="start" >$48,210</text>
+    <rect x="16" y="126" width="48" height="14" rx="7" fill="#FFFFFF" fill-opacity=".2"/><text x="40" y="136" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" >+12.4%</text>
+    <g transform="translate(12,160)"><rect width="148" height="74" rx="12" fill="#FFFFFF" filter="url(#ds)"/><text x="12" y="20" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="start" >Growth</text>
+      <path d="M12,60 C30,52 38,56 54,44 C70,32 80,48 96,36 C110,26 122,30 136,16 L136,66 L12,66 Z" fill="url(#area)"/>
+      <path d="M12,60 C30,52 38,56 54,44 C70,32 80,48 96,36 C110,26 122,30 136,16" fill="none" stroke="#6366F1" stroke-width="2.4" stroke-linecap="round"/></g>
+    <g transform="translate(12,246)">
+      <rect width="148" height="30" rx="10" fill="#FFFFFF" filter="url(#ds)"/><circle cx="16" cy="15" r="8" fill="#E0E7FF"/><text x="32" y="13" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0F172A" text-anchor="start" >Northwind</text><text x="32" y="23" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="7.5" font-weight="600" fill="#15803D" text-anchor="start" >Paid</text><text x="138" y="18" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#0F172A" text-anchor="end" >$2,400</text>
+      <g transform="translate(0,36)"><rect width="148" height="30" rx="10" fill="#FFFFFF" filter="url(#ds)"/><circle cx="16" cy="15" r="8" fill="#FDE68A"/><text x="32" y="13" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0F172A" text-anchor="start" >Lumen Labs</text><text x="32" y="23" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="7.5" font-weight="600" fill="#B45309" text-anchor="start" >Pending</text><text x="138" y="18" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" fill="#0F172A" text-anchor="end" >$890</text></g></g>
+    <rect y="318" width="172" height="44" fill="#FFFFFF"/>
+    <circle cx="30" cy="336" r="6" fill="#6366F1"/><circle cx="72" cy="336" r="6" fill="#CBD5E1"/><circle cx="114" cy="336" r="6" fill="#CBD5E1"/><circle cx="148" cy="336" r="6" fill="#CBD5E1"/>
+  </g></g>
+  <rect x="226" y="705" width="58" height="14" rx="7" fill="#0B0B12"/>
+
+  <text x="255" y="1118" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#25206B" text-anchor="middle" letter-spacing="4" fill-opacity=".55">MOBILE</text>
+  <text x="918" y="940" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#25206B" text-anchor="middle" letter-spacing="4" fill-opacity=".55">TABLET</text>
+  <text x="450" y="745" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#25206B" text-anchor="middle" letter-spacing="4" fill-opacity=".55">DESKTOP</text>
+</svg>

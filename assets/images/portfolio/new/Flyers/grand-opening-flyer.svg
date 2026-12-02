@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e6cf"/><stop offset="1" stop-color="#e2c39a"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8142f"/><stop offset="1" stop-color="#8c0a1e"/></linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#f9b61b"/></radialGradient>
+<radialGradient id="curry" cx="0.5" cy="0.4" r="0.7"><stop offset="0" stop-color="#f08a1c"/><stop offset="1" stop-color="#b8420d"/></radialGradient>
+<linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e6"/><stop offset="1" stop-color="#e9c9a0"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dx="0" dy="26"/><feComponentTransfer><feFuncA type="linear" slope="0.38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="pg"><rect width="700" height="990" rx="6"/></clipPath>
+<g id="chili"><path d="M0 0 C30 -6 62 14 84 52 C88 60 80 62 74 56 C54 34 28 24 2 22 Z" fill="#e5192c"/><path d="M0 0 C-4 -10 -2 -16 6 -20" stroke="#2f7a2f" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+<g id="star"><path d="M0 -26 L7 -8 L26 -8 L11 4 L17 24 L0 12 L-17 24 L-11 4 L-26 -8 L-7 -8Z" fill="#7a3a12"/><circle r="5" fill="#4a210a"/></g>
+</defs>
+<rect width="1200" height="1200" fill="url(#bg)"/>
+<circle cx="130" cy="120" r="260" fill="#ffffff" opacity="0.18"/>
+<circle cx="1100" cy="1090" r="320" fill="#b9814a" opacity="0.18"/>
+<g transform="rotate(-2 600 600)">
+<g transform="translate(250 105)" filter="url(#sh)">
+<g clip-path="url(#pg)">
+<rect width="700" height="990" fill="url(#red)"/>
+<circle cx="350" cy="330" r="300" fill="#ffffff" opacity="0.06"/>
+<circle cx="350" cy="330" r="235" fill="url(#sun)"/>
+<g stroke="#fff" stroke-opacity="0.35" stroke-width="3" fill="none"><circle cx="350" cy="330" r="258"/><circle cx="350" cy="330" r="280" stroke-dasharray="4 10"/></g>
+<!-- scattered leaves -->
+<g fill="#2f8a3a"><path d="M40 200 q40 -40 80 0 q-40 40 -80 0z"/><path d="M570 120 q40 -40 80 0 q-40 40 -80 0z" transform="rotate(30 610 120)"/><path d="M590 420 q36 -34 72 0 q-36 34 -72 0z" transform="rotate(-25 626 420)"/></g>
+<use href="#chili" transform="translate(70 420) rotate(-25) scale(1.1)"/>
+<use href="#chili" transform="translate(640 300) rotate(180) scale(1.0)"/>
+<use href="#chili" transform="translate(120 140) rotate(20) scale(0.8)"/>
+<!-- steam -->
+<g stroke="#fff" stroke-opacity="0.75" stroke-width="7" fill="none" stroke-linecap="round"><path d="M290 205 C270 175 310 160 290 125"/><path d="M350 195 C330 160 372 140 350 100"/><path d="M410 205 C392 178 430 160 412 128"/></g>
+<!-- bowl -->
+<ellipse cx="350" cy="450" rx="190" ry="26" fill="#000" opacity="0.18"/>
+<path d="M170 290 L530 290 C530 410 460 460 350 460 C240 460 170 410 170 290Z" fill="url(#bowl)"/>
+<path d="M200 380 C260 410 440 410 500 380" stroke="#c0392b" stroke-width="6" fill="none"/>
+<path d="M230 410 C290 432 410 432 470 410" stroke="#f0a30a" stroke-width="5" fill="none"/>
+<ellipse cx="350" cy="290" rx="180" ry="38" fill="#f9ead2"/>
+<ellipse cx="350" cy="292" rx="162" ry="30" fill="url(#curry)"/>
+<g fill="#ffd54a"><circle cx="300" cy="285" r="10"/><circle cx="340" cy="298" r="12"/><circle cx="390" cy="284" r="10"/><circle cx="420" cy="298" r="8"/></g>
+<g fill="#3a9a3a"><path d="M330 278 q12 -14 24 0 q-12 12 -24 0z"/><path d="M372 292 q10 -12 20 0 q-10 10 -20 0z"/></g>
+<use href="#star" transform="translate(280 296) scale(0.7)"/>
+<use href="#star" transform="translate(440 288) scale(0.6)"/>
+<!-- text -->
+<text x="350" y="580" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="10" fill="#ffd54a">GRAND OPENING</text>
+<text x="350" y="650" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="68" fill="#ffffff">Spice Route</text>
+<text x="350" y="712" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="48" fill="#ffd54a">Kitchen</text>
+<line x1="230" y1="738" x2="470" y2="738" stroke="#ffd54a" stroke-width="2"/>
+<text x="350" y="772" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#ffe9cf">Authentic flavours from the old spice trade</text>
+<!-- badge -->
+<g transform="translate(560 560) rotate(12)">
+<path d="M0 -78 L18 -58 L44 -64 L50 -38 L74 -26 L62 -2 L74 22 L50 34 L44 62 L18 56 L0 78 L-18 56 L-44 62 L-50 34 L-74 22 L-62 -2 L-74 -26 L-50 -38 L-44 -64 L-18 -58Z" fill="#ffd54a" stroke="#fff" stroke-width="4"/>
+<text y="4" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="46" fill="#b0102a">30%</text>
+<text y="28" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="20" fill="#b0102a">OFF</text>
+<text y="-30" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="2" fill="#b0102a">ALL DAY</text>
+</g>
+<!-- info panel -->
+<rect x="0" y="800" width="700" height="190" fill="#fff4de"/>
+<path d="M0 800 Q 87 780 175 800 T 350 800 T 525 800 T 700 800 V812 H0Z" fill="#fff4de"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<text x="50" y="850" font-size="14" font-weight="700" letter-spacing="3" fill="#c8102e">SATURDAY</text>
+<text x="50" y="896" font-size="44" font-weight="800" fill="#3b1a0c">14 Aug 2027</text>
+<text x="52" y="924" font-size="15" fill="#6b4a36">12 noon – 11 pm · live music · free tasting</text>
+<line x1="400" y1="828" x2="400" y2="960" stroke="#c8102e" stroke-opacity="0.4"/>
+<text x="428" y="850" font-size="14" font-weight="700" letter-spacing="3" fill="#c8102e">FIND US</text>
+<text x="428" y="880" font-size="17" font-weight="600" fill="#3b1a0c">48 Saffron Lane</text>
+<text x="428" y="904" font-size="17" fill="#3b1a0c">Camden, London NW1</text>
+<text x="428" y="934" font-size="15" fill="#6b4a36">+44 20 0000 0147</text>
+<text x="428" y="956" font-size="15" font-weight="600" fill="#c8102e">www.spiceroutekitchen.example</text>
+</g>
+<rect x="0" y="0" width="700" height="990" fill="none" stroke="#fff" stroke-opacity="0.2" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <title>Nimbus Coffee logo presentation</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8F0E4"/><stop offset="1" stop-color="#EBDCC6"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".38" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#4A2C1D" flood-opacity=".22"/></filter>
+    <filter id="shm" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#4A2C1D" flood-opacity=".35"/></filter>
+    
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <rect x="50" y="50" width="1100" height="1100" rx="36" fill="none" stroke="#3B2316" stroke-opacity=".14" stroke-width="2"/>
+  <text x="100" y="116" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="5" fill="#3B2316" fill-opacity=".55">BRAND IDENTITY</text>
+  <text x="1100" y="116" text-anchor="end" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="5" fill="#3B2316" fill-opacity=".55">COFFEE ROASTERS</text>
+  <g transform="translate(600,420) scale(1.65)" filter="url(#shm)">
+  <rect x="-62" y="-70" width="124" height="30" rx="15" fill="#D9954F"/>
+  <circle cx="-36" cy="-70" r="26" fill="#D9954F"/><circle cx="2" cy="-90" r="36" fill="#D9954F"/><circle cx="40" cy="-68" r="28" fill="#D9954F"/>
+  <path d="M-72,-18 H72 V20 C72,68 40,98 0,98 C-40,98 -72,68 -72,20 Z" fill="#4A2C1D"/>
+  <path d="M68,0 C112,-4 112,58 60,60" fill="none" stroke="#4A2C1D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M-46,10 H46" stroke="#D9954F" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+  <rect x="-62" y="108" width="124" height="10" rx="5" fill="#4A2C1D"/></g>
+  <text x="600" y="715" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" letter-spacing="14" fill="#3B2316">NIMBUS</text>
+  <g transform="translate(600,775)"><line x1="-220" x2="-130" y1="0" y2="0" stroke="#D9954F" stroke-width="3"/><line x1="130" x2="220" y1="0" y2="0" stroke="#D9954F" stroke-width="3"/>
+  <text y="9" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="500" letter-spacing="12" fill="#A4673A">COFFEE</text></g>
+  <text x="600" y="835" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#3B2316" fill-opacity=".65">Small-batch roasts, slow mornings.</text>
+  <line x1="100" y1="880" x2="1100" y2="880" stroke="#3B2316" stroke-opacity=".14" stroke-width="2"/>
+  <text x="100" y="925" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#3B2316" fill-opacity=".5">PALETTE</text>
+  <circle cx="190" cy="990" r="36" fill="#4A2C1D"  filter="url(#sh)"/>
+    <text x="190" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#3B2316" fill-opacity=".6">#4A2C1D</text>
+<circle cx="290" cy="990" r="36" fill="#D9954F"  filter="url(#sh)"/>
+    <text x="290" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#3B2316" fill-opacity=".6">#D9954F</text>
+<circle cx="390" cy="990" r="36" fill="#A4673A"  filter="url(#sh)"/>
+    <text x="390" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#3B2316" fill-opacity=".6">#A4673A</text>
+<circle cx="490" cy="990" r="36" fill="#F8F0E4" stroke="#3B2316" stroke-opacity=".25" stroke-width="2" filter="url(#sh)"/>
+    <text x="490" y="1060" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#3B2316" fill-opacity=".6">#F8F0E4</text>
+  <g transform="translate(690,925)">
+    <rect width="170" height="130" rx="18" fill="#3B2316"  filter="url(#sh)"/>
+    <g transform="translate(85,50) scale(.3)">
+  <rect x="-62" y="-70" width="124" height="30" rx="15" fill="#F3D7B0"/>
+  <circle cx="-36" cy="-70" r="26" fill="#F3D7B0"/><circle cx="2" cy="-90" r="36" fill="#F3D7B0"/><circle cx="40" cy="-68" r="28" fill="#F3D7B0"/>
+  <path d="M-72,-18 H72 V20 C72,68 40,98 0,98 C-40,98 -72,68 -72,20 Z" fill="#D9954F"/>
+  <path d="M68,0 C112,-4 112,58 60,60" fill="none" stroke="#D9954F" stroke-width="12" stroke-linecap="round"/>
+  <path d="M-46,10 H46" stroke="#F3D7B0" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+  <rect x="-62" y="108" width="124" height="10" rx="5" fill="#D9954F"/></g>
+    <text x="85" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" letter-spacing="4" fill="#F3D7B0">NIMBUS</text>
+  </g>
+  <g transform="translate(890,925)">
+    <rect width="170" height="130" rx="18" fill="#FFFAF1" stroke="#3B2316" stroke-opacity=".15" stroke-width="2" filter="url(#sh)"/>
+    <g transform="translate(85,50) scale(.3)">
+  <rect x="-62" y="-70" width="124" height="30" rx="15" fill="#D9954F"/>
+  <circle cx="-36" cy="-70" r="26" fill="#D9954F"/><circle cx="2" cy="-90" r="36" fill="#D9954F"/><circle cx="40" cy="-68" r="28" fill="#D9954F"/>
+  <path d="M-72,-18 H72 V20 C72,68 40,98 0,98 C-40,98 -72,68 -72,20 Z" fill="#4A2C1D"/>
+  <path d="M68,0 C112,-4 112,58 60,60" fill="none" stroke="#4A2C1D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M-46,10 H46" stroke="#D9954F" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+  <rect x="-62" y="108" width="124" height="10" rx="5" fill="#4A2C1D"/></g>
+    <text x="85" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" letter-spacing="4" fill="#D9954F">NIMBUS</text>
+  </g>
+</svg>
