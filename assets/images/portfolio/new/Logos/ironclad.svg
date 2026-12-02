@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<title>Ironclad Security logo presentation</title><defs><linearGradient id="irG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#0E9F92"/></linearGradient></defs>
+<rect x="0" y="0" width="1200" height="1200" fill="#F2F6F9"/>
+<g font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<text x="80" y="108" font-size="14" font-weight="500" letter-spacing="3" fill="#3C7F86">LOGO DESIGN · 2026</text>
+<text x="1123" y="108" font-size="14" font-weight="500" letter-spacing="3" text-anchor="end" fill="#3C7F86">CYBER-SECURITY</text>
+<rect x="80" y="140" width="1040" height="2" fill="#0B1F3A" fill-opacity=".18"/>
+<g transform="translate(600 340) scale(1.1)"><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="#0B1F3A"/><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="none" stroke="#14B8A6" stroke-opacity=".55" stroke-width="3" transform="scale(.82)"/><circle cx="0" cy="-12" r="12" fill="#14B8A6"/><path d="M-6,-4 L6,-4 L11,28 L-11,28Z" fill="#14B8A6"/></g>
+<text x="602" y="512" font-size="66" font-weight="700" letter-spacing="4" text-anchor="middle" fill="#0B1F3A">IRONCLAD</text>
+<text x="603" y="566" font-size="16" font-weight="500" letter-spacing="6" text-anchor="middle" fill="#3C7F86">SECURITY WITHOUT COMPROMISE</text>
+<text x="80" y="636" font-size="12" font-weight="600" letter-spacing="3" fill="#3C7F86">COLOUR PALETTE</text>
+<rect x="80" y="652" width="192" height="80" rx="12" fill="#0B1F3A"/>
+<text x="176.5" y="764" font-size="14" font-weight="500" letter-spacing="1" text-anchor="middle" fill="#0B1F3A">#0B1F3A</text>
+<rect x="292" y="652" width="192" height="80" rx="12" fill="#16385F"/>
+<text x="388.5" y="764" font-size="14" font-weight="500" letter-spacing="1" text-anchor="middle" fill="#0B1F3A">#16385F</text>
+<rect x="504" y="652" width="192" height="80" rx="12" fill="#0E9F92"/>
+<text x="600.5" y="764" font-size="14" font-weight="500" letter-spacing="1" text-anchor="middle" fill="#0B1F3A">#0E9F92</text>
+<rect x="716" y="652" width="192" height="80" rx="12" fill="#14B8A6"/>
+<text x="812.5" y="764" font-size="14" font-weight="500" letter-spacing="1" text-anchor="middle" fill="#0B1F3A">#14B8A6</text>
+<rect x="928" y="652" width="192" height="80" rx="12" fill="#E4F5F3" stroke="#0B1F3A" stroke-opacity=".15"/>
+<text x="1024.5" y="764" font-size="14" font-weight="500" letter-spacing="1" text-anchor="middle" fill="#0B1F3A">#E4F5F3</text>
+<rect x="80" y="820" width="330" height="300" rx="20" fill="#0B1F3A"/>
+<g transform="translate(245 936) scale(.8)"><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="url(#irG)"/><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="none" stroke="#0B1F3A" stroke-opacity=".55" stroke-width="3" transform="scale(.82)"/><circle cx="0" cy="-12" r="12" fill="#0B1F3A"/><path d="M-6,-4 L6,-4 L11,28 L-11,28Z" fill="#0B1F3A"/></g>
+<text x="246.5" y="1052" font-size="28" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#F2F6F9">IRONCLAD</text>
+<rect x="435" y="820" width="330" height="300" rx="20" fill="#0E9F92"/>
+<g transform="translate(600 936) scale(.8)"><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="#0B1F3A"/><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="none" stroke="#14B8A6" stroke-opacity=".55" stroke-width="3" transform="scale(.82)"/><circle cx="0" cy="-12" r="12" fill="#14B8A6"/><path d="M-6,-4 L6,-4 L11,28 L-11,28Z" fill="#14B8A6"/></g>
+<text x="601.5" y="1052" font-size="28" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#FFFFFF">IRONCLAD</text>
+<rect x="790" y="820" width="330" height="300" rx="20" fill="#DDE7EE"/>
+<rect x="870" y="885" width="170" height="170" rx="40" fill="#0B1F3A"/>
+<g transform="translate(955 970) scale(.8)"><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="url(#irG)"/><path d="M0,-72 L58,-50 V4 C58,40 30,62 0,76 C-30,62 -58,40 -58,4 V-50Z" fill="none" stroke="#0B1F3A" stroke-opacity=".55" stroke-width="3" transform="scale(.82)"/><circle cx="0" cy="-12" r="12" fill="#0B1F3A"/><path d="M-6,-4 L6,-4 L11,28 L-11,28Z" fill="#0B1F3A"/></g>
+</g></svg>
